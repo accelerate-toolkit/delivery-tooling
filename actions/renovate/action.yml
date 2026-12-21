@@ -9,7 +9,7 @@ inputs:
     default: full
   renovate-version:
     description: Exact Renovate version
-    default: 45.35.2
+    default: 45.44.5
   apm-version:
     description: Optional exact APM version for consumers with versioned APM lockfiles
     default: ''
@@ -28,11 +28,11 @@ runs:
       run: bash "$ACTION_PATH/run.sh" --check
     - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
-        node-version: 26.15.0
+        node-version: 26.15.1
     - if: inputs.apm-version != ''
       uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       with:
-        version: 0.13.15
+        version: 0.14.0
         enable-cache: false
     - name: Install optional APM CLI
       if: inputs.apm-version != ''
