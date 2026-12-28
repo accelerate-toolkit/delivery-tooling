@@ -9,7 +9,7 @@ inputs:
     default: full
   renovate-version:
     description: Exact Renovate version
-    default: 45.44.5
+    default: 45.57.0
   apm-version:
     description: Optional exact APM version for consumers with versioned APM lockfiles
     default: ''
