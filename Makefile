@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-RENOVATE_IMAGE := ghcr.io/renovatebot/renovate:45.44.5
+RENOVATE_IMAGE := ghcr.io/renovatebot/renovate:45.57.0
 ACTIONLINT_VERSION := 1.7.12
 
 .PHONY: help setup check config-check workflows-check test runner-test release-test release-plan
